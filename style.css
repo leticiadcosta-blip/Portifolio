@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #e79999;
+    background-color: #dfadb5;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,7 +21,7 @@ body {
 
 
 .caixa-login {
-    background-color: #c78cb0;
+    background-color: #b9606f;
     padding: 40px 35px;
     border-radius: 16px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
@@ -88,7 +88,7 @@ body {
 .btn-entrar {
     width: 100%;
     padding: 14px;
-    background: linear-gradient( #cf7786);
+    background: linear-gradient( #ffffff);
     color: #000000;
     border: none;
     border-radius: 8px;
